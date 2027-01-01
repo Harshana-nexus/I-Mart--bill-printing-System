@@ -7,7 +7,7 @@ The **iMart Bill Printing System** is a Java-based application developed to simp
 
 The system also calculates the total payment amount, determines the outstanding balance, and automatically calculates the change to be returned based on the amount received from the customer.
 
-## Features
+## 🫆Features
 
 - **Customer Management** – Enter customer names and phone numbers.
 - **Product Management** – Add purchased goods and their respective quantities.
@@ -17,17 +17,17 @@ The system also calculates the total payment amount, determines the outstanding 
 - **Payment Handling** – Enter the amount received from the customer.
 - **Change Calculation** – Automatically calculate the change to be returned.
 
-## Technologies Used
+## 🦾Technologies Used
 
 - Java
 - Object-Oriented Programming (OOP)
 - Java Standard Libraries
 
-## Project Objective
+##☁️ Project Objective
 
 The main objective of this project is to develop a simple and efficient retail billing solution while improving practical programming skills and understanding of Java concepts.
 
-## Developer
+##⚡ Developer
 
 **Harshana Dimuth**
 
@@ -39,4 +39,4 @@ Completed / Academic Project
 
 ---
 
-*Code. Learn. Build. Improve.*
+*⚡Code. Learn. Build. Improve.👌*
